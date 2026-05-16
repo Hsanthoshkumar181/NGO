@@ -1,0 +1,48 @@
+# Image Placeholders
+
+This folder contains placeholder images for the ImpactBridge AI platform.
+
+## Required Images:
+
+### Homepage:
+- hero-bg.jpg (1920x1080) - Hero section background
+- education-impact.jpg (800x600) - Education impact story
+- water-impact.jpg (800x600) - Water project impact story
+
+### User Avatars:
+- admin-avatar.jpg (200x200) - Admin user avatar
+- donor-avatar.jpg (200x200) - Donor user avatar  
+- ngo-avatar.jpg (200x200) - NGO user avatar
+- donor1.jpg (100x100) - Testimonial donor 1
+- donor2.jpg (100x100) - Testimonial donor 2
+- ngo1.jpg (100x100) - Testimonial NGO representative
+
+### Campaigns:
+- campaign1.jpg (400x300) - Education campaign
+- campaign2.jpg (400x300) - Water campaign  
+- campaign3.jpg (400x300) - Food campaign
+
+### NGO Logos:
+- smile-foundation-logo.png (150x150)
+- teach-for-india-logo.png (150x150)
+- akshaya-patra-logo.png (150x150)
+- water-org-logo.png (150x150)
+
+## Image Guidelines:
+- Use high-quality, professional images
+- Ensure images are optimized for web (compressed)
+- Use consistent aspect ratios within categories
+- Include alt text for accessibility
+- Consider using WebP format for better compression
+
+## Placeholder Services:
+You can use these services to generate placeholder images:
+- https://picsum.photos/ - Random photos
+- https://via.placeholder.com/ - Solid color placeholders
+- https://unsplash.com/ - Free stock photos
+- https://pexels.com/ - Free stock photos
+
+## Example URLs for development:
+- Hero background: https://picsum.photos/1920/1080?random=1
+- Campaign images: https://picsum.photos/400/300?random=2
+- User avatars: https://picsum.photos/200/200?random=3
